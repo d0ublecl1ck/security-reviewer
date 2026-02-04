@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Reviewer"
+  short_description: "Help with Security Reviewer tasks"
+  default_prompt: "Use $security-reviewer to audit changes for OWASP risks (secrets, injection, SSRF) and propose concrete fixes."
